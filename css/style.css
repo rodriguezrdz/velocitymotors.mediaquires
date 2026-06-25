@@ -1,0 +1,154 @@
+/* Estilos gerais */
+body {
+    background-color: #0f0f0f;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1b1b1b !important;
+    border-bottom: 2px solid #ff2d2d;
+}
+
+.navbar-brand {
+    color: #ff2d2d !important;
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.nav-link {
+    color: #ffffff !important;
+}
+
+.nav-link:hover {
+    color: #ff2d2d !important;
+}
+
+/* Hero */
+.hero {
+    background-color: #1b1b1b;
+    padding: 80px 0 60px 0;
+    border-bottom: 3px solid #ff2d2d;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.hero p {
+    color: #cccccc;
+    font-size: 1.1rem;
+}
+
+.destaque {
+    color: #ff2d2d;
+}
+
+/* Cards */
+.card {
+    background-color: #1b1b1b;
+    border: 1px solid #333333;
+    color: #ffffff;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #ff2d2d;
+}
+
+.card-title {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #aaaaaa;
+    font-size: 0.9rem;
+}
+
+.preco {
+    color: #ff2d2d;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Seção de veículos */
+#veiculos {
+    padding: 60px 0;
+}
+
+.titulo-secao {
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.linha-vermelha {
+    width: 50px;
+    height: 3px;
+    background-color: #ff2d2d;
+    margin-bottom: 40px;
+}
+
+/* Botão */
+.btn-vermelho {
+    background-color: #ff2d2d;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-vermelho:hover {
+    background-color: #cc0000;
+    color: #ffffff;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1b1b1b;
+    padding: 25px 0;
+    border-top: 2px solid #ff2d2d;
+    color: #aaaaaa;
+}
+
+.social-links a {
+    color: #aaaaaa;
+    font-size: 1.3rem;
+    margin: 0 8px;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    color: #ff2d2d;
+}
+
+/* Página selecionado.html */
+.pagina-detalhe {
+    padding: 80px 0 60px 0;
+}
+
+.spec-box {
+    background-color: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 6px;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+}
+
+.spec-box span {
+    color: #ff2d2d;
+    font-weight: bold;
+}
+
+.img-detalhe {
+    width: 100%;
+    border-radius: 8px;
+    border: 2px solid #333;
+}
